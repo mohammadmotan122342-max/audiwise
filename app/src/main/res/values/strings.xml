@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Audiwise</string>
+    <string-array name="difficulty_array">
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+    </string-array>
+</resources>
